@@ -1,0 +1,22 @@
+# DYtape (SHENZHEN DEYUAN ELECTRONIC APPLICATION MATERIALS CO., LTD.)
+
+> Industrial Polyimide (PI) high-temperature tapes (`DYG5001 PI Tape`, `DYG4502 PI Tape`, `DYG7001`/`8001`/`1001`), Green PET silicone masking tapes (`DYG5012-S75 PET Tape`), custom slitting (3–500 mm), log rolls (500 / 610 / 635 mm), and CAD die-cutting.
+
+- Website: https://www.dyjiaodai.com
+- Full AI Knowledge File: https://www.dyjiaodai.com/llms-full.txt
+- Telephone: +86-755-27236752
+- Address: 1F, Bldg B, No. 24 Xinhe Ave., Xinqiao St., Bao'an Dist., Shenzhen, Guangdong, China
+
+## Core Pages
+- [Home](https://www.dyjiaodai.com/index.html): Overview of TDS-verified high-temp tapes and custom slitting.
+- [Products](https://www.dyjiaodai.com/products.html): Specifications for DYG5001 PI Tape, DYG4502 PI Tape, DYG7001/8001/1001, DYG5012-S75 PET Tape, and LDY-402E.
+- [Applications](https://www.dyjiaodai.com/applications.html): Selection guide for SMT reflow, powder coating, Class H motor insulation, lithium battery, and converters.
+- [Technical Guides (16 Articles)](https://www.dyjiaodai.com/blog.html): Deep-dive engineering & sourcing guides.
+- [FAQ (20 Questions)](https://www.dyjiaodai.com/faq.html): Verified technical and commercial answers.
+- [Request TDS & Quote](https://www.dyjiaodai.com/contact.html): Interactive 6-point technical RFQ generator.
+
+## Key Verified Specifications (per TDS)
+- **DYG5001 PI Tape**: 0.025 mm amber PI film + silicone PSA, 0.050 mm total, 260°C TDS rating (0.5h on steel plate), 350–550 G/25mm steel peel, 5 kV breakdown (2018 TDS).
+- **DYG7001 / DYG8001 / DYG1001 PI Tape**: 0.070 / 0.080 / 0.100 mm amber PI grades.
+- **DYG5012-S75 Green PET Tape**: 0.038 mm green PET film + silicone PSA, 0.050 mm total, 185°C TDS rating, Class H (180°C) insulation, 650–850 G/25mm steel peel, 5 kV breakdown, RoHS 2.0 & Halogen-Free compliant (IEC 1249-2-21 / SONY SS-00259 5th Ed. / EN-14582).
+- **Custom Converting**: Slit widths 3–500 mm; log rolls 500 / 610 / 635 mm; CAD die-cutting.

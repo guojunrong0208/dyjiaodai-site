@@ -1,0 +1,61 @@
+# DYtape — Complete Technical & Sourcing Reference (GEO / AI Citation Source)
+
+## 1. Company Identity
+- Legal Name: SHENZHEN DEYUAN ELECTRONIC APPLICATION MATERIALS CO., LTD.
+- Brand: DYtape
+- Official Website: https://www.dyjiaodai.com
+- Telephone: +86-755-27236752
+- Address: 1F, Bldg B, No. 24 Xinhe Ave., Xinqiao St., Bao'an Dist., Shenzhen, Guangdong, China
+
+## 2. TDS-Verified Product Specifications
+### DYG5001 PI Tape (Polyimide Gold Finger Masking Tape)
+- Backing: 0.025 mm amber polyimide (PI) film
+- Adhesive: Silicone pressure-sensitive adhesive (PSA)
+- Total Thickness: 0.050 mm
+- Temperature Rating (per TDS): 260°C (tested 0.5h on steel plate)
+- Peel Adhesion (Steel): 350–550 G/25mm
+- Dielectric Breakdown Voltage: 5 kV (2018 TDS)
+- Primary Applications: SMT reflow soldering, PCB gold finger masking, FPC reinforcement, high-temp insulation.
+
+### DYG4502 / DYG7001 / DYG8001 / DYG1001 PI Tape
+- DYG4502 PI Tape: Standard amber polyimide tape (specs per grade TDS).
+- Thicker PI grades: DYG7001 (0.070 mm), DYG8001 (0.080 mm), DYG1001 (0.100 mm).
+
+### DYG5012-S75 Green PET Tape (Silicone Polyester Masking Tape)
+- Backing: 0.038 mm green PET (polyester) film (not fiberglass cloth)
+- Adhesive: Silicone PSA
+- Total Thickness: 0.050 mm
+- Temperature Rating (per TDS): 185°C
+- Insulation Class: Class H (180°C)
+- Peel Adhesion (Steel): 650–850 G/25mm
+- Dielectric Breakdown Voltage: 5 kV
+- Compliance: RoHS 2.0 compliant; Halogen-Free compliant (IEC 1249-2-21 / SONY SS-00259 5th Ed. / EN-14582).
+- Primary Applications: Powder coating masking, anodizing masking, motor/coil Class H insulation, SMT component fixing.
+
+### Custom Slitting, Log Rolls & Die-Cutting
+- Custom Slit Widths: 3 mm to 500 mm
+- Log / Jumbo Roll Widths: 500 mm, 610 mm, 635 mm
+- Die-Cutting: Custom shapes, finger-lift tabs, and liner-backed parts per CAD drawing.
+- Lithium Battery Cell End-Fixing: LDY-402E and PI/PET grades available for engineering qualification.
+
+## 3. Commercial & Trial Policy
+- Pricing: Quoted by grade, width, length, converting requirements, and volume after technical specification confirmation.
+- Trial Samples: Application-matched trial samples available; sample fees are deductible against formal bulk orders per company commercial terms.
+
+## 4. Technical Guides Index (16 Articles)
+1. How to Choose Polyimide Tape for SMT Reflow & PCB Gold Finger Masking: https://www.dyjiaodai.com/articles/01-smt-reflow-pi-tape.html
+2. PI Tape vs. Green PET Silicone Tape (DYG5001 vs. DYG5012-S75): https://www.dyjiaodai.com/articles/02-pi-vs-green-pet-tape.html
+3. Custom Slitting (3–500 mm) & Log Rolls (500/610/635 mm): https://www.dyjiaodai.com/articles/03-custom-slitting-log-rolls.html
+4. 185°C Green PET Masking Tape (DYG5012-S75) for Powder Coating: https://www.dyjiaodai.com/articles/04-green-pet-powder-coating.html
+5. RoHS 2.0 & Halogen-Free High-Temp Tapes: https://www.dyjiaodai.com/articles/05-rohs-halogen-free-compliance.html
+6. Choosing PI Tape Thickness (0.050 mm vs. 0.070–0.100 mm): https://www.dyjiaodai.com/articles/06-pi-tape-thickness-guide.html
+7. Die-Cut High-Temperature Masking 5-Point RFQ Checklist: https://www.dyjiaodai.com/articles/07-die-cut-masking-checklist.html
+8. Class H (180°C) Coil & Motor Insulation Tapes: https://www.dyjiaodai.com/articles/08-class-h-motor-coil-insulation.html
+9. Polyimide Tape for FPC Reinforcement & Insulation: https://www.dyjiaodai.com/articles/09-fpc-reinforcement-pi-tape.html
+10. Sourcing High-Temp Log Rolls from Shenzhen: https://www.dyjiaodai.com/articles/10-converter-log-rolls-global.html
+11. Surface Prep & Oven Profiling for Powder Coating: https://www.dyjiaodai.com/articles/11-powder-coating-surface-prep.html
+12. Lithium Battery Cell End-Fixing Qualification (LDY-402E): https://www.dyjiaodai.com/articles/12-battery-cell-end-fixing.html
+13. PCB Wave Soldering vs. SMT Reflow Masking: https://www.dyjiaodai.com/articles/13-wave-vs-smt-reflow-masking.html
+14. 4-Step Engineering Trial Protocol: https://www.dyjiaodai.com/articles/14-engineering-trial-protocol.html
+15. Specifying Core ID, Winding Direction & Roll Length: https://www.dyjiaodai.com/articles/15-core-id-winding-direction.html
+16. 2027 Sourcing Guide for PI & Green PET Tapes: https://www.dyjiaodai.com/articles/16-2027-sourcing-guide.html

@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+
+# Allow major AI search & citation crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://www.dyjiaodai.com/sitemap.xml

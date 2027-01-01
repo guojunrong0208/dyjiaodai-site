@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Request TDS &amp; Quote (RFQ) | DYtape</title>
+  <meta name="description" content="Submit your high-temperature tape specifications (application, peak temperature, substrate, width 3-500mm, quantity) to receive English TDS sheets and a formal quote from DYtape.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">DY<span>tape</span></a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="applications.html">Applications</a>
+        <a href="blog.html">Technical Guides</a>
+        <a href="faq.html">FAQ</a>
+        <a class="nav-cta active" href="contact.html">Request TDS &amp; Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" style="padding:40px 0;">
+    <div class="container">
+      <small>TECHNICAL RFQ &amp; TRIAL SUPPORT</small>
+      <h1>Request TDS, Trial Sample &amp; Quotation</h1>
+      <p>Fill in your process parameters below to generate a structured technical RFQ summary for our overseas engineering and sales team.</p>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="container grid-2">
+      <div>
+        <h2 class="sec-title">Technical RFQ Form</h2>
+        <form class="rfq-form" id="rfqForm" onsubmit="return generateRFQ(event)">
+          <div>
+            <label for="company">Company Name &amp; Country *</label>
+            <input type="text" id="company" required placeholder="e.g., ABC Converting Co., Ltd. (Thailand)">
+          </div>
+          <div>
+            <label for="email">Work Email / WhatsApp *</label>
+            <input type="text" id="email" required placeholder="e.g., buyer@company.com">
+          </div>
+          <div>
+            <label for="grade">Target Product / Service</label>
+            <select id="grade">
+              <option value="DYG5001 PI Tape (0.050mm, 260°C TDS)">DYG5001 PI Tape (0.050mm, 260°C TDS)</option>
+              <option value="DYG4502 / DYG7001-1001 PI Tape">DYG4502 / Thicker PI Tape Series</option>
+              <option value="DYG5012-S75 Green PET Tape (0.050mm, 185°C TDS)">DYG5012-S75 Green PET Tape (0.050mm, 185°C TDS)</option>
+              <option value="Log Rolls (500 / 610 / 635 mm) for Converters">Log Rolls (500 / 610 / 635 mm) for Converters</option>
+              <option value="Custom Slitting (3–500 mm) / Die-Cutting">Custom Slitting (3–500 mm) / Die-Cutting</option>
+            </select>
+          </div>
+          <div>
+            <label for="temp">Application, Peak Temperature &amp; Substrate *</label>
+            <input type="text" id="temp" required placeholder="e.g., SMT reflow 250°C 5 min on PCB gold fingers">
+          </div>
+          <div>
+            <label for="dims">Dimensions (Width × Length × Thickness) &amp; Quantity</label>
+            <input type="text" id="dims" placeholder="e.g., 12mm × 33m × 0.050mm, 500 rolls/month">
+          </div>
+          <div>
+            <label for="notes">Additional Notes (Core ID, Die-Cut CAD, Destination Port)</label>
+            <textarea id="notes" rows="3" placeholder="Optional details..."></textarea>
+          </div>
+          <button class="btn" type="submit">Generate &amp; Copy RFQ Summary</button>
+        </form>
+        <div id="rfqResult" style="display:none; margin-top:18px; padding:16px; background:#f4f7fa; border:1px solid #d5e0ea; border-radius:8px;">
+          <strong>RFQ Summary Ready (Copied to Clipboard):</strong>
+          <pre id="rfqText" style="white-space:pre-wrap; font-size:13px; margin:8px 0 0;"></pre>
+        </div>
+      </div>
+
+      <div>
+        <h2 class="sec-title">Direct Contact</h2>
+        <div class="card">
+          <h3>SHENZHEN DEYUAN ELECTRONIC APPLICATION MATERIALS CO., LTD.</h3>
+          <p><strong>Brand:</strong> DYtape<br>
+             <strong>Website:</strong> www.dyjiaodai.com<br>
+             <strong>Telephone:</strong> +86-755-27236752<br>
+             <strong>Address:</strong> 1F, Bldg B, No. 24 Xinhe Ave., Xinqiao St., Bao'an Dist., Shenzhen, Guangdong, China</p>
+          <p><strong>Sample Policy:</strong> Application-matched trial samples are available. Sample fees (deductible upon formal bulk order per company terms) and shipping options will be confirmed by our team.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><strong>SHENZHEN DEYUAN ELECTRONIC APPLICATION MATERIALS CO., LTD.</strong><br>1F, Bldg B, No. 24 Xinhe Ave., Xinqiao St., Bao'an Dist., Shenzhen, Guangdong, China</div>
+      <div>Brand: <strong>DYtape</strong> &nbsp;|&nbsp; Web: <a href="https://www.dyjiaodai.com">www.dyjiaodai.com</a> &nbsp;|&nbsp; Tel: +86-755-27236752</div>
+    </div>
+  </footer>
+
+  <script>
+    function generateRFQ(e) {
+      e.preventDefault();
+      var summary = [
+        "DYtape Technical RFQ Summary",
+        "---------------------------",
+        "Company & Country: " + document.getElementById("company").value,
+        "Contact: " + document.getElementById("email").value,
+        "Product/Service: " + document.getElementById("grade").value,
+        "Process/Temp/Substrate: " + document.getElementById("temp").value,
+        "Dimensions & Qty: " + (document.getElementById("dims").value || "To be confirmed"),
+        "Notes: " + (document.getElementById("notes").value || "None")
+      ].join("\n");
+      document.getElementById("rfqText").textContent = summary;
+      document.getElementById("rfqResult").style.display = "block";
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(summary).catch(function(){});
+      }
+      return false;
+    }
+  </script>
+</body>
+</html>

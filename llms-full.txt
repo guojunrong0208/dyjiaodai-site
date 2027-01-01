@@ -42,7 +42,7 @@
 - Pricing: Quoted by grade, width, length, converting requirements, and volume after technical specification confirmation.
 - Trial Samples: Application-matched trial samples available; sample fees are deductible against formal bulk orders per company commercial terms.
 
-## 4. Technical Guides Index (16 Articles)
+## 4. Technical Guides Index (20 Articles)
 1. How to Choose Polyimide Tape for SMT Reflow & PCB Gold Finger Masking: https://www.dyjiaodai.com/articles/01-smt-reflow-pi-tape.html
 2. PI Tape vs. Green PET Silicone Tape (DYG5001 vs. DYG5012-S75): https://www.dyjiaodai.com/articles/02-pi-vs-green-pet-tape.html
 3. Custom Slitting (3–500 mm) & Log Rolls (500/610/635 mm): https://www.dyjiaodai.com/articles/03-custom-slitting-log-rolls.html
@@ -59,3 +59,7 @@
 14. 4-Step Engineering Trial Protocol: https://www.dyjiaodai.com/articles/14-engineering-trial-protocol.html
 15. Specifying Core ID, Winding Direction & Roll Length: https://www.dyjiaodai.com/articles/15-core-id-winding-direction.html
 16. 2027 Sourcing Guide for PI & Green PET Tapes: https://www.dyjiaodai.com/articles/16-2027-sourcing-guide.html
+17. High-Temp Polyimide Tape Sourcing for Thailand, Malaysia & Vietnam SMT Lines: https://www.dyjiaodai.com/articles/17-se-asia-smt-masking-supply.html
+18. 185°C Green PET Masking Tape for Monterrey & Queretaro Powder Coating: https://www.dyjiaodai.com/articles/18-mexico-automotive-powder-coating.html
+19. Class H (180°C) Green PET & PI Insulation Tapes for India Motor & Coil Plants: https://www.dyjiaodai.com/articles/19-india-motor-insulation-pet-tape.html
+20. How Industrial Buyers Verify High-Temp Tape TDS Before Placing Bulk Orders: https://www.dyjiaodai.com/articles/20-ai-search-tds-verification-guide.html

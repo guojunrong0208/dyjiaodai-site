@@ -135,6 +135,36 @@ h2.sec-title {
   border-top: 3px solid var(--bg-navy);
 }
 .card h3 { margin-top: 0; color: var(--bg-navy); }
+.card-img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin-bottom: 14px;
+  display: block;
+  border: 1px solid var(--border);
+}
+.video-box {
+  background: var(--bg-dark);
+  padding: 16px;
+  border-radius: 8px;
+  color: var(--white);
+}
+.video-box video {
+  width: 100%;
+  border-radius: 6px;
+  display: block;
+  background: #000;
+}
+.video-box h3 {
+  color: var(--accent);
+  margin: 12px 0 6px;
+  font-size: 18px;
+}
+.video-box p {
+  margin: 0;
+  font-size: 14px;
+  color: #c2d4e6;
+}
 table {
   width: 100%;
   border-collapse: collapse;

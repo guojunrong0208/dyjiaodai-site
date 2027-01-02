@@ -100,6 +100,18 @@
   </footer>
 
   <script>
+    (function(){
+      var p = new URLSearchParams(window.location.search).get("grade");
+      if (!p) return;
+      var sel = document.getElementById("grade");
+      var map = {
+        "DYG5001": 0,
+        "DYG4502": 1,
+        "DYG7001": 1,
+        "DYG5012": 2
+      };
+      if (map[p] !== undefined && sel.options[map[p]]) sel.selectedIndex = map[p];
+    })();
     function generateRFQ(e) {
       e.preventDefault();
       var summary = [
